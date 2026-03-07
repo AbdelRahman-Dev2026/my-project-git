@@ -7,3 +7,6 @@ area_2 = user % 60
 area_3 = area_1 % area_2
 
 print(area_1 ,area_2 )
+
+
+
